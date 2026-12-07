@@ -1,0 +1,1069 @@
+
+:root {
+  --bg: #090714;
+  --bg2: #100b20;
+  --surface: #17112a;
+  --surface2: #201735;
+  --purple: #9b70df;
+  --violet: #c5a4ff;
+  --blue: #6c9cff;
+  --gold: #e6c47b;
+  --text: #f5f0ff;
+  --muted: #a49bb8;
+  --border: rgba(190, 160, 255, .15);
+  --font: "DM Sans", sans-serif;
+  --display: "Orbitron", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(91, 45, 150, .13), transparent 35%),
+    radial-gradient(ellipse at 85% 65%, rgba(35, 77, 160, .10), transparent 35%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+#stars {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.header {
+  height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(9, 7, 20, .83);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-family: var(--display);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+.logo span:last-child {
+  color: var(--violet);
+}
+
+.logo-symbol {
+  color: var(--gold);
+  margin-right: 5px;
+}
+
+.navigation {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.navigation a {
+  color: var(--muted);
+  font-size: 12px;
+  transition: .25s;
+}
+
+.navigation a:hover {
+  color: var(--gold);
+}
+
+.menu-toggle {
+  display: none;
+  color: var(--text);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 8px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 700px;
+  height: calc(100vh - 76px);
+  max-height: 900px;
+  padding: 80px 9%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  right: -100px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: radial-gradient(circle, rgba(101, 65, 170, .18), transparent 68%);
+}
+
+.hero-content {
+  max-width: 600px;
+  z-index: 2;
+}
+
+.eyebrow, .section-label, .card-kicker {
+  font-family: var(--display);
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--gold);
+}
+
+.live-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #a9e4bd;
+  border-radius: 50%;
+  margin-right: 8px;
+  box-shadow: 0 0 12px #a9e4bd;
+}
+
+.hero h1 {
+  font-family: var(--display);
+  font-size: clamp(43px, 7vw, 82px);
+  line-height: 1.12;
+  letter-spacing: -3px;
+  margin: 25px 0;
+}
+
+.hero h1 span {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--violet);
+  text-shadow: 0 0 35px rgba(155, 112, 223, .22);
+}
+
+.hero-description {
+  max-width: 470px;
+  line-height: 1.9;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.hero-actions {
+  display: flex;
+  gap: 13px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
+
+.button {
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+  cursor: pointer;
+}
+
+.button-primary {
+  background: linear-gradient(110deg, #9a6bdf, #6949aa);
+  color: white;
+  box-shadow: 0 8px 30px rgba(125, 80, 190, .22);
+}
+
+.button-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 35px rgba(155, 112, 223, .4);
+}
+
+.button-outline {
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.025);
+  color: var(--text);
+}
+
+.button-outline:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.hero-stats {
+  display: flex;
+  gap: 38px;
+  margin-top: 65px;
+  flex-wrap: wrap;
+}
+
+.hero-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.hero-stats strong {
+  font-family: var(--display);
+  color: var(--violet);
+  font-size: 18px;
+}
+
+.hero-stats span {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.hero-orbit {
+  position: absolute;
+  width: 550px;
+  height: 550px;
+  right: 4%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+}
+
+.orbit {
+  position: absolute;
+  border: 1px solid rgba(180, 150, 255, .2);
+  border-radius: 50%;
+  transform: rotate(-25deg);
+}
+
+.orbit-one { width: 230px; height: 230px; }
+.orbit-two { width: 360px; height: 360px; }
+.orbit-three { width: 500px; height: 500px; }
+
+.cosmic-planet {
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 35% 30%, #b7a0ed, transparent 15%),
+    radial-gradient(circle at 70% 65%, #29204e, transparent 30%),
+    linear-gradient(135deg, #8870c7, #2e2359 55%, #0d0a1c);
+  box-shadow: inset -20px -20px 45px #080614, 0 0 70px rgba(137, 101, 222, .4);
+  animation: float 7s ease-in-out infinite;
+}
+
+.orbit-moon {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  top: 100px;
+  right: 110px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 18px var(--gold);
+}
+
+@keyframes float {
+  50% { transform: translateY(-15px); }
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 25px;
+  left: 9%;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+.scroll-indicator span {
+  color: var(--gold);
+  margin-left: 10px;
+}
+
+.section {
+  padding: 110px 9%;
+}
+
+.section-heading {
+  max-width: 660px;
+  margin-bottom: 48px;
+}
+
+.section-heading h2 {
+  font-family: var(--display);
+  font-size: clamp(26px, 4vw, 43px);
+  line-height: 1.35;
+  margin: 17px 0;
+}
+
+.section-heading h2 span,
+.secret-content h2 span {
+  color: var(--violet);
+}
+
+.section-heading p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.feature-grid, .cosmic-grid, .mystery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.feature-card, .cosmic-card, .mystery-card, .developer-card {
+  border: 1px solid var(--border);
+  background: linear-gradient(145deg, rgba(35, 25, 57, .82), rgba(16, 12, 29, .9));
+  border-radius: 13px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.feature-card {
+  padding: 30px;
+  min-height: 260px;
+}
+
+.feature-card:hover, .cosmic-card:hover, .mystery-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(194, 164, 255, .45);
+}
+
+.feature-icon {
+  font-size: 30px;
+  color: var(--violet);
+  margin-bottom: 26px;
+}
+
+.feature-blue .feature-icon { color: var(--blue); }
+.feature-gold .feature-icon { color: var(--gold); }
+
+.feature-card h3, .cosmic-info h3, .mystery-card h3 {
+  font-family: var(--display);
+  font-size: 19px;
+  margin: 12px 0;
+}
+
+.feature-card p, .cosmic-info p, .mystery-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.text-link, .details-button {
+  display: inline-block;
+  margin-top: 22px;
+  color: var(--gold);
+  font-size: 11px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.galaxies-section {
+  background: linear-gradient(180deg, transparent, rgba(35, 20, 60, .18), transparent);
+}
+
+.cosmic-card {
+  min-width: 0;
+}
+
+.cosmic-art {
+  height: 190px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: radial-gradient(circle, #352456, #100b20 70%);
+}
+
+.cosmic-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent, rgba(5, 4, 12, .55));
+}
+
+.cosmic-art span {
+  font-size: 130px;
+  z-index: 1;
+  filter: drop-shadow(0 0 25px rgba(200, 170, 255, .8));
+}
+
+.spiral-art span {
+  color: #d7b6ff;
+  transform: rotate(20deg);
+  text-shadow: 0 0 20px #9568d6, 0 0 50px #7353a7;
+}
+
+.andromeda-art {
+  background: radial-gradient(ellipse, #614a91, #16102a 70%);
+}
+
+.andromeda-art span { color: #d9d4ff; }
+
+.sombrero-art {
+  background: radial-gradient(ellipse, #795c9d, #0c0917 70%);
+}
+
+.sombrero-art span { color: #e4c89c; }
+
+.cosmic-info {
+  padding: 25px;
+}
+
+.solar-section {
+  background: radial-gradient(ellipse at 25% 50%, rgba(115, 76, 160, .12), transparent 55%);
+}
+
+.solar-layout {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.solar-visual {
+  position: relative;
+  width: min(100%, 540px);
+  aspect-ratio: 1;
+  margin: auto;
+  display: grid;
+  place-items: center;
+}
+
+.sun {
+  width: 43px;
+  height: 43px;
+  background: #ffcb69;
+  border-radius: 50%;
+  box-shadow: 0 0 30px #f6a849, 0 0 85px rgba(246, 168, 73, .4);
+  z-index: 2;
+}
+
+.solar-orbit {
+  position: absolute;
+  border: 1px solid rgba(190, 170, 230, .17);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  animation: rotate 28s linear infinite;
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+.mercury-orbit { width: 90px; height: 90px; }
+.venus-orbit { width: 140px; height: 140px; animation-duration: 36s; }
+.earth-orbit { width: 195px; height: 195px; animation-duration: 45s; }
+.mars-orbit { width: 250px; height: 250px; animation-duration: 55s; }
+.jupiter-orbit { width: 320px; height: 320px; animation-duration: 75s; }
+.saturn-orbit { width: 390px; height: 390px; animation-duration: 90s; }
+.uranus-orbit { width: 455px; height: 455px; animation-duration: 110s; }
+.neptune-orbit { width: 520px; height: 520px; animation-duration: 130s; }
+
+.planet {
+  display: block;
+  border-radius: 50%;
+  margin-right: -5px;
+}
+
+.mercury { width: 8px; height: 8px; background: #aaa5a3; }
+.venus { width: 11px; height: 11px; background: #d7ae80; }
+.earth { width: 13px; height: 13px; background: #4798e8; box-shadow: inset -4px -3px 3px #16345c; }
+.mars { width: 10px; height: 10px; background: #d36a4d; }
+.jupiter { width: 25px; height: 25px; background: #d8aa79; }
+.saturn { width: 21px; height: 21px; background: #dfc28c; box-shadow: 0 0 0 4px rgba(225, 198, 142, .4); }
+.uranus { width: 17px; height: 17px; background: #83d4d4; }
+.neptune { width: 17px; height: 17px; background: #386fda; }
+
+.planet-panel {
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: rgba(20, 14, 35, .8);
+}
+
+.planet-list {
+  margin: 20px 0 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.planet-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 8px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 11px;
+  text-align: left;
+}
+
+.planet-option span:last-child { margin-left: auto; }
+
+.planet-option.active, .planet-option:hover {
+  background: rgba(155, 112, 223, .12);
+  border-color: var(--border);
+  color: white;
+}
+
+.mini-planet {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.planet-description {
+  border-top: 1px solid var(--border);
+  padding-top: 22px;
+}
+
+.planet-description h3 {
+  font-family: var(--display);
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.planet-description p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.planet-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 18px;
+}
+
+.planet-fact strong {
+  color: var(--gold);
+  font-family: var(--display);
+  font-size: 15px;
+}
+
+.planet-fact span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.mysteries-section {
+  background: linear-gradient(180deg, transparent, rgba(25, 14, 45, .35), transparent);
+}
+
+.mystery-card {
+  padding: 28px;
+  min-height: 280px;
+}
+
+.mystery-symbol {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  font-size: 60px;
+  color: var(--violet);
+  text-shadow: 0 0 25px rgba(160, 110, 220, .7);
+}
+
+.nebula-card .mystery-symbol { color: #d58be7; }
+.dark-card .mystery-symbol { color: var(--gold); }
+
+.star-lifecycle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 35px 20px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: rgba(22, 15, 38, .75);
+}
+
+.life-step {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.life-icon {
+  font-size: 43px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  text-shadow: 0 0 22px currentColor;
+}
+
+.nebula-icon { color: #c17bdc; }
+.star-icon { color: #f6d47e; }
+.giant-icon { color: #e98e70; }
+.end-icon { color: #a98bdf; }
+
+.life-step strong {
+  font-family: var(--display);
+  font-size: 12px;
+}
+
+.life-step small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.life-arrow { color: var(--gold); }
+
+.note {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+.discoveries-section {
+  background: rgba(25, 17, 42, .3);
+}
+
+.timeline {
+  max-width: 750px;
+  border-left: 1px solid rgba(190, 160, 255, .35);
+  margin-left: 12px;
+}
+
+.timeline-item {
+  padding: 0 0 35px 30px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 20px;
+}
+
+.timeline-item::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 14px var(--gold);
+  position: absolute;
+  left: -5px;
+  top: 4px;
+}
+
+.timeline-item > span {
+  color: var(--gold);
+  font-family: var(--display);
+  font-size: 13px;
+}
+
+.timeline-item h3 {
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.timeline-item p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  max-width: 650px;
+  padding: 7px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.search-box input {
+  min-width: 0;
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 12px;
+  color: white;
+  font-family: var(--font);
+}
+
+.search-box button {
+  background: var(--purple);
+  color: white;
+  border: 0;
+  padding: 0 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.search-results {
+  max-width: 650px;
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.search-result {
+  display: block;
+  padding: 12px 15px;
+  margin: 7px 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+
+.search-result strong {
+  color: var(--violet);
+  display: block;
+}
+
+.quote-section {
+  padding: 100px 10%;
+  text-align: center;
+  background: radial-gradient(ellipse, rgba(92, 58, 144, .22), transparent 65%);
+}
+
+.quote-section > span {
+  font-size: 35px;
+  color: var(--gold);
+}
+
+.quote-section blockquote {
+  max-width: 780px;
+  margin: 25px auto;
+  font-family: var(--display);
+  font-size: clamp(19px, 3vw, 29px);
+  line-height: 1.6;
+}
+
+.quote-section small {
+  color: var(--muted);
+  letter-spacing: 2px;
+  font-size: 9px;
+}
+
+.developers-section {
+  text-align: center;
+}
+
+.developers-section .section-heading {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.developer-card {
+  max-width: 400px;
+  padding: 40px 25px;
+  margin: auto;
+}
+
+.developer-avatar {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #a27bda, #44306f);
+  color: var(--gold);
+  font-size: 35px;
+  box-shadow: 0 0 35px rgba(155, 112, 223, .3);
+}
+
+.developer-card h3 {
+  font-family: var(--display);
+  font-size: 17px;
+  margin: 12px 0;
+}
+
+.developer-card p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.developer-credit {
+  display: block;
+  margin-top: 25px;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.secret-section {
+  display: none;
+  min-height: 70vh;
+  padding: 100px 20px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at center, rgba(103, 46, 140, .3), transparent 65%),
+    #080511;
+}
+
+.secret-section.visible {
+  display: flex;
+}
+
+.secret-content {
+  max-width: 650px;
+}
+
+.secret-symbol {
+  display: block;
+  font-size: 60px;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.secret-content h2 {
+  font-family: var(--display);
+  font-size: clamp(25px, 5vw, 45px);
+  margin: 20px 0;
+}
+
+.secret-content p {
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.secret-code {
+  font-family: var(--display);
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  margin: 30px 0;
+}
+
+.footer {
+  position: relative;
+  text-align: center;
+  padding: 55px 20px 25px;
+  background: #07050f;
+  border-top: 1px solid var(--border);
+}
+
+.footer p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 13px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.footer-links a:hover { color: var(--gold); }
+
+.footer > small {
+  color: #716a7f;
+  font-size: 9px;
+}
+
+.secret-trigger {
+  display: block;
+  margin: 0 auto 22px;
+  background: transparent;
+  border: 0;
+  color: #5c4b79;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.secret-trigger:hover {
+  color: var(--gold);
+  text-shadow: 0 0 15px var(--gold);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(4, 3, 10, .85);
+  backdrop-filter: blur(8px);
+}
+
+.modal.open { display: flex; }
+
+.modal-content {
+  position: relative;
+  max-width: 500px;
+  width: 100%;
+  padding: 40px;
+  background: #171128;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.modal-content h2 {
+  font-family: var(--display);
+  margin: 20px 0;
+  font-size: 22px;
+}
+
+.modal-content p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.modal-close {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  color: white;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.toast {
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translate(-50%, 20px);
+  padding: 13px 20px;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--text);
+  border-radius: 8px;
+  font-size: 12px;
+  opacity: 0;
+  pointer-events: none;
+  transition: .3s;
+  z-index: 300;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (max-width: 1050px) {
+  .navigation { gap: 13px; }
+  .navigation a { font-size: 10px; }
+  .hero-orbit { right: -140px; opacity: .6; }
+  .solar-layout { gap: 25px; }
+}
+
+@media (max-width: 760px) {
+  .header { padding: 0 6%; height: 68px; }
+  .menu-toggle { display: block; }
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: rgba(13, 9, 25, .98);
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  .navigation.open { display: flex; }
+  .navigation a { padding: 13px; font-size: 13px; }
+  .hero {
+    min-height: 760px;
+    height: auto;
+    padding: 100px 7%;
+    align-items: flex-start;
+  }
+  .hero-orbit {
+    width: 400px;
+    height: 400px;
+    top: auto;
+    bottom: -110px;
+    right: -140px;
+    opacity: .45;
+  }
+  .orbit-one { width: 170px; height: 170px; }
+  .orbit-two { width: 280px; height: 280px; }
+  .orbit-three { width: 380px; height: 380px; }
+  .cosmic-planet { width: 120px; height: 120px; }
+  .hero-stats { gap: 22px; margin-top: 40px; }
+  .hero-stats strong { font-size: 15px; }
+  .scroll-indicator { left: 7%; }
+  .section { padding: 80px 7%; }
+  .feature-grid, .cosmic-grid, .mystery-grid { grid-template-columns: 1fr; }
+  .feature-card { min-height: 220px; }
+  .solar-layout { grid-template-columns: 1fr; }
+  .solar-visual { width: 100%; max-width: 440px; }
+  .neptune-orbit { width: 100%; height: 100%; }
+  .uranus-orbit { width: 87%; height: 87%; }
+  .saturn-orbit { width: 75%; height: 75%; }
+  .jupiter-orbit { width: 63%; height: 63%; }
+  .mars-orbit { width: 51%; height: 51%; }
+  .earth-orbit { width: 39%; height: 39%; }
+  .venus-orbit { width: 28%; height: 28%; }
+  .mercury-orbit { width: 18%; height: 18%; }
+  
