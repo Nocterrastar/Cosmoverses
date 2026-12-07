@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090714">
+  <meta name="description" content="COSMOVERSE: uma jornada interativa pelo universo, galáxias, estrelas e mistérios do espaço.">
+  <title>COSMOVERSE | Beyond the Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="stars"></canvas>
+
+  <header class="header">
+    <a href="#home" class="logo">
+      <span class="logo-symbol">✦</span>
+      COSMO<span>VERSE</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home">Início</a>
+      <a href="#universe">Universo</a>
+      <a href="#galaxies">Galáxias</a>
+      <a href="#solar">Sistema Solar</a>
+      <a href="#mysteries">Mistérios</a>
+      <a href="#discoveries">Descobertas</a>
+      <a href="#developers">Desenvolvedores</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> UMA JORNADA PELO INFINITO</div>
+        <h1>BEYOND THE<br><span>UNIVERSE</span></h1>
+        <p class="hero-description">
+          Existem mundos além da nossa imaginação.
+          Descubra galáxias, estrelas, planetas e os maiores
+          mistérios do cosmos.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#universe" class="button button-primary">Explorar o universo <span>↗</span></a>
+          <a href="#solar" class="button button-outline">Conhecer os planetas</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>∞</strong><span>Possibilidades</span></div>
+          <div><strong>13,8 bi</strong><span>Anos de universo</span></div>
+          <div><strong>1</strong><span>Grande jornada</span></div>
+        </div>
+      </div>
+
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="cosmic-planet"></div>
+        <div class="orbit-moon"></div>
+      </div>
+
+      <div class="scroll-indicator">ROLE PARA EXPLORAR <span>↓</span></div>
+    </section>
+
+    <section class="intro section" id="universe">
+      <div class="section-heading">
+        <span class="section-label">01 / O COSMOS</span>
+        <h2>Um universo de <span>possibilidades.</span></h2>
+        <p>O espaço é muito maior e mais complexo do que podemos imaginar. Cada descoberta revela novas perguntas.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card feature-purple">
+          <div class="feature-icon">✧</div>
+          <span class="card-kicker">ESTRUTURAS CÓSMICAS</span>
+          <h3>Galáxias</h3>
+          <p>Enormes sistemas de estrelas, gás, poeira e matéria escura unidos pela gravidade.</p>
+          <a href="#galaxies" class="text-link">Explorar galáxias ↗</a>
+        </article>
+
+        <article class="feature-card feature-blue">
+          <div class="feature-icon">☼</div>
+          <span class="card-kicker">LUZ E ENERGIA</span>
+          <h3>Estrelas</h3>
+          <p>Esferas gigantes de plasma que produzem energia por meio da fusão nuclear.</p>
+          <a href="#stars" class="text-link">Conhecer estrelas ↗</a>
+        </article>
+
+        <article class="feature-card feature-gold">
+          <div class="feature-icon">◉</div>
+          <span class="card-kicker">MUNDOS DISTANTES</span>
+          <h3>Exoplanetas</h3>
+          <p>Planetas que orbitam estrelas além do nosso Sistema Solar.</p>
+          <a href="#discoveries" class="text-link">Ver descobertas ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section galaxies-section" id="galaxies">
+      <div class="section-heading">
+        <span class="section-label">02 / ESTRUTURAS CÓSMICAS</span>
+        <h2>Entre bilhões de <span>galáxias.</span></h2>
+        <p>Algumas das estruturas mais fascinantes já observadas no universo.</p>
+      </div>
+
+      <div class="cosmic-grid">
+        <article class="cosmic-card galaxy-card">
+          <div class="cosmic-art spiral-art"><span>✦</span></div>
+          <div class="cosmic-info">
+            <span class="card-kicker">GALÁXIA ESPIRAL</span>
+            <h3>Via Láctea</h3>
+            <p>É a galáxia que abriga o nosso Sistema Solar. Possui bilhões de estrelas.</p>
+            <button class="details-button" data-info="milky">Conhecer mais ↗</button>
+          </div>
+        </article>
+
+        <article class="cosmic-card galaxy-card">
+          <div class="cosmic-art andromeda-art"><span>✧</span></div>
+          <div class="cosmic-info">
+            <span class="card-kicker">GALÁXIA ESPIRAL</span>
+            <h3>Andrômeda</h3>
+            <p>Uma grande galáxia vizinha da Via Láctea, localizada a milhões de anos-luz.</p>
+            <button class="details-button" data-info="andromeda">Conhecer mais ↗</button>
+          </div>
+        </article>
+
+        <article class="cosmic-card galaxy-card">
+          <div class="cosmic-art sombrero-art"><span>✦</span></div>
+          <div class="cosmic-info">
+            <span class="card-kicker">GALÁXIA LENTICULAR</span>
+            <h3>Galáxia do Sombrero</h3>
+            <p>Conhecida por seu formato marcante e pela faixa escura de poeira.</p>
+            <button class="details-button" data-info="sombrero">Conhecer mais ↗</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section solar-section" id="solar">
+      <div class="section-heading">
+        <span class="section-label">03 / NOSSA VIZINHANÇA</span>
+        <h2>O nosso <span>Sistema Solar.</span></h2>
+        <p>Oito planetas, inúmeras luas e uma estrela que mantém tudo em movimento.</p>
+      </div>
+
+      <div class="solar-layout">
+        <div class="solar-visual">
+          <div class="sun"></div>
+          <div class="solar-orbit mercury-orbit"><div class="planet mercury"></div></div>
+          <div class="solar-orbit venus-orbit"><div class="planet venus"></div></div>
+          <div class="solar-orbit earth-orbit"><div class="planet earth"></div></div>
+          <div class="solar-orbit mars-orbit"><div class="planet mars"></div></div>
+          <div class="solar-orbit jupiter-orbit"><div class="planet jupiter"></div></div>
+          <div class="solar-orbit saturn-orbit"><div class="planet saturn"></div></div>
+          <div class="solar-orbit uranus-orbit"><div class="planet uranus"></div></div>
+          <div class="solar-orbit neptune-orbit"><div class="planet neptune"></div></div>
+        </div>
+
+        <div class="planet-panel">
+          <span class="section-label">SELECIONE UM PLANETA</span>
+          <div class="planet-list" id="planetList">
+            <button class="planet-option active" data-planet="earth"> <span class="mini-planet earth"></span> Terra <span>↗</span></button>
+            <button class="planet-option" data-planet="mercury"><span class="mini-planet mercury"></span> Mercúrio <span>↗</span></button>
+            <button class="planet-option" data-planet="venus"><span class="mini-planet venus"></span> Vênus <span>↗</span></button>
+            <button class="planet-option" data-planet="mars"><span class="mini-planet mars"></span> Marte <span>↗</span></button>
+            <button class="planet-option" data-planet="jupiter"><span class="mini-planet jupiter"></span> Júpiter <span>↗</span></button>
+            <button class="planet-option" data-planet="saturn"><span class="mini-planet saturn"></span> Saturno <span>↗</span></button>
+            <button class="planet-option" data-planet="uranus"><span class="mini-planet uranus"></span> Urano <span>↗</span></button>
+            <button class="planet-option" data-planet="neptune"><span class="mini-planet neptune"></span> Netuno <span>↗</span></button>
+          </div>
+          <div class="planet-description" id="planetDescription">
+            <span class="card-kicker">NOSSO LAR</span>
+            <h3>Terra</h3>
+            <p>O único mundo conhecido que abriga vida. Possui oceanos de água líquida e uma atmosfera rica em nitrogênio e oxigênio.</p>
+            <div class="planet-fact"><strong>149,6 milhões km</strong><span>Distância média do Sol</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section mysteries-section" id="mysteries">
+      <div class="section-heading">
+        <span class="section-label">04 / ALÉM DO CONHECIDO</span>
+        <h2>Os grandes <span>mistérios.</span></h2>
+        <p>Fenômenos que desafiam nossa compreensão e continuam sendo estudados.</p>
+      </div>
+
+      <div class="mystery-grid">
+        <article class="mystery-card blackhole-card">
+          <div class="mystery-symbol">◉</div>
+          <span class="card-kicker">GRAVIDADE EXTREMA</span>
+          <h3>Buracos negros</h3>
+          <p>Regiões do espaço-tempo cuja gravidade é tão intensa que nada pode escapar de dentro do horizonte de eventos.</p>
+          <button class="details-button" data-info="blackhole">Investigar ↗</button>
+        </article>
+
+        <article class="mystery-card nebula-card">
+          <div class="mystery-symbol">✺</div>
+          <span class="card-kicker">BERÇOS ESTELARES</span>
+          <h3> nebulosas</h3>
+          <p>Grandes nuvens de gás e poeira onde estrelas podem nascer ou deixar seus vestígios.</p>
+          <button class="details-button" data-info="nebula">Investigar ↗</button>
+        </article>
+
+        <article class="mystery-card dark-card">
+          <div class="mystery-symbol">∞</div>
+          <span class="card-kicker">O INVISÍVEL</span>
+          <h3>Matéria escura</h3>
+          <p>Uma forma de matéria que não emite luz, mas cuja presença é percebida por seus efeitos gravitacionais.</p>
+          <button class="details-button" data-info="darkmatter">Investigar ↗</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section stars-section" id="stars">
+      <div class="section-heading">
+        <span class="section-label">05 / LUZES DO COSMOS</span>
+        <h2>O ciclo das <span>estrelas.</span></h2>
+        <p>As estrelas nascem, evoluem e podem terminar suas vidas de diferentes maneiras.</p>
+      </div>
+      <div class="star-lifecycle">
+        <div class="life-step"><span class="life-icon nebula-icon">✺</span><strong>Nebulosa</strong><small>Nascimento</small></div>
+        <span class="life-arrow">→</span>
+        <div class="life-step"><span class="life-icon star-icon">✦</span><strong>Estrela</strong><small>Sequência principal</small></div>
+        <span class="life-arrow">→</span>
+        <div class="life-step"><span class="life-icon giant-icon">✹</span><strong>Gigante</strong><small>Expansão</small></div>
+        <span class="life-arrow">→</span>
+        <div class="life-step"><span class="life-icon end-icon">◉</span><strong>Destino</strong><small>Varia conforme a massa</small></div>
+      </div>
+      <p class="note">O destino de uma estrela depende principalmente de sua massa inicial. Estrelas diferentes podem terminar como anãs brancas, estrelas de nêutrons ou buracos negros.</p>
+    </section>
+
+    <section class="section discoveries-section" id="discoveries">
+      <div class="section-heading">
+        <span class="section-label">06 / CONHECIMENTO</span>
+        <h2>Descobertas que <span>mudaram tudo.</span></h2>
+        <p>Alguns marcos importantes da exploração espacial.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item"><span>1957</span><div><h3>Sputnik 1</h3><p>O primeiro satélite artificial da Terra foi lançado ao espaço.</p></div></article>
+        <article class="timeline-item"><span>1969</span><div><h3>Primeiros passos na Lua</h3><p>Humanos caminharam pela primeira vez na superfície lunar.</p></div></article>
+        <article class="timeline-item"><span>1990</span><div><h3>Telescópio Hubble</h3><p>O telescópio espacial Hubble começou sua missão de observação.</p></div></article>
+        <article class="timeline-item"><span>2021</span><div><h3>Telescópio James Webb</h3><p>O observatório espacial James Webb foi lançado para investigar o universo.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section search-section" id="search">
+      <div class="section-heading">
+        <span class="section-label">07 / EXPLORAÇÃO</span>
+        <h2>O que você deseja <span>encontrar?</span></h2>
+        <p>Pesquise entre os assuntos disponíveis no COSMOVERSE.</p>
+      </div>
+      <div class="search-box">
+        <input type="search" id="cosmicSearch" placeholder="Ex.: Saturno, galáxias, buracos negros...">
+        <button id="searchButton">Pesquisar ↗</button>
+      </div>
+      <div class="search-results" id="searchResults" aria-live="polite"></div>
+    </section>
+
+    <section class="quote-section">
+      <span>✦</span>
+      <blockquote>“O universo não é apenas mais estranho do que imaginamos. É mais estranho do que podemos imaginar.”</blockquote>
+      <small>UMA REFLEXÃO SOBRE O COSMOS</small>
+    </section>
+
+    <section class="section developers-section" id="developers">
+      <div class="section-heading">
+        <span class="section-label">08 / POR TRÁS DO PROJETO</span>
+        <h2>Conheça os <span>criadores.</span></h2>
+        <p>Uma experiência criada para transformar curiosidade em exploração.</p>
+      </div>
+      <div class="developer-card">
+        <div class="developer-avatar">✦</div>
+        <span class="card-kicker">CRIADOR DO PROJETO</span>
+        <h3>Cosmoverse Studios</h3>
+        <p>Desenvolvimento, criatividade e exploração científica.</p>
+        <span class="developer-credit">COSMOVERSE © <span id="year"></span></span>
+      </div>
+    </section>
+
+    <section class="secret-section" id="secretSection">
+      <div class="secret-content">
+        <span class="secret-symbol">⌁</span>
+        <span class="section-label">ARQUIVO CLASSIFICADO</span>
+        <h2>Você encontrou o <span>desconhecido.</span></h2>
+        <p>Nem tudo o que existe no universo está pronto para ser revelado.</p>
+        <div class="secret-code">TRANSMISSÃO: 0X-COSMOS</div>
+        <button class="button button-outline" id="closeSecret">Voltar à exploração</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">✦ COSMO<span>VERSE</span></a>
+    <p>Explore beyond what you know.</p>
+    <div class="footer-links">
+      <a href="#home">Início</a>
+      <a href="#universe">Universo</a>
+      <a href="#developers">Projeto</a>
+    </div>
+    <button class="secret-trigger" id="secretTrigger" aria-label="Acessar arquivo secreto">✦</button>
+    <small>© <span id="footerYear"></span> COSMOVERSE. Todos os direitos reservados.</small>
+  </footer>
+
+  <div class="modal" id="infoModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">×</button>
+      <span class="section-label">ARQUIVO COSMOVERSE</span>
+      <h2 id="modalTitle">Informação</h2>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+  </html>
+      
